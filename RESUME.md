@@ -1,5 +1,5 @@
 # Chaitanya.D
-*Software Architect | Swedish Educated | Building systems across telecom, networking & cloud*
+*Software Systems Architect | Open Source Inference | Swedish Educated*
 
 [+91 81473 76106](tel:+918147376106)
 | [chaitanya@chadan.in](mailto:chaitanya@chadan.in)
@@ -8,31 +8,26 @@
 | [github.com/dandugula](https://www.github.com/dandugula)
 
 ## Skills
-C++11/14/17/20/23
-| Agentic Engineering
-| Golang | Python
-| Docker | Kubernetes | Agentic AI
-| Kafka | REST API
-| LangChain | LangGraph | LangSmith
-| PostgreSQL | TimescaleDB | Sqlite
-| TuringDB | Databases | Graph databases
-| Microservices Architecture
-| Git | jj-vcs | VOIP | SIP
-| Network Packet Analysis
-| WireShark | Data Analytics
-| DSL Parsers (ANTLR)
-| System Design | OOP Design Patterns
-| Functional Programming Patterns
-| CI/CD Pipelines | Jenkins
-| MATLAB | Mathematica | Bluetooth Stack
-| Technical Leadership
-| AWS | C | Elixir
-| Distributed and Scalable Systems
-| Cross-fucntional team collaboration
-| GNU / Linux
-| Debugging / troubleshooting
-  
+vLLM | Distributed AI Inference | Kubernetes
+| Kafka | C++23/20/17/14/11 | Golang
+| Python | Docker | Microservices | REST API
+| Agentic Engineering | LangChain | RAG
+| AWS | PostgreSQL | Pinecone | Networking Protocols
+| Unix/Linux | Distributed System Design
+| Event Driven Architecture | Technical Leadership
+| Collaborating with cross-functional teams
+| ESP32 IoT development.
+
 ## Work Experience
+
+### vLLM Open Source Contributer 📍 Bangalore, India 
+*Sep 2026 - Present*
+
+- Built vLLM from source and brought it up on both NVIDIA (CUDA) and AMD (ROCm) GPUs; resolved toolchain/
+CUDA version mismatches and validated with the project's unit tests and example workloads.
+- Benchmarked serving throughput/latency with GuideLLM and aiperf across load levels on open-weights models.
+- Working towards improving the KV cache transfer mechanism on AMD accelerators using UMBP.
+- Active reviewer on vLLM pull requests.
 
 ### Spirent (VIAVI), Staff Software Engineer (*Architect*) 📍 Bangalore, India
 *2019 - Present*
